@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>דף נחיתה קלאסי — הירו · יתרונות · קריאה לפעולה · טופס</title>
+  <meta name="description" content="דף נחיתה נקי ורספונסיבי, ממוקד המרה. כולל מקטע הירו, יתרונות, קריאה לפעולה וטופס יצירת קשר.">
+  <meta property="og:title" content="דף נחיתה קלאסי">
+  <meta property="og:description" content="הירו · יתרונות · CTA · טופס">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site">
+    <div class="container">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="לוגו">
+        <b>השֵׁם שלך — פיתוח פרונט‑אנד</b>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="top">
+      <div class="container wrap">
+        <div>
+          <span class="badge">דפי נחיתה & תיקוני באגים קטנים</span>
+          <h1>דף נחיתה נקי ורספונסיבי — במהירות.</h1>
+          <p class="lead">מפתח פרונט‑אנד שמתרכז בדפי נחיתה ותיקוני באגים קטנים. בנייה מדויקת, מובייל תחילה, והעברת פרויקט מסודרת.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#contact" data-scroll>קבל הצעת מחיר</a>
+            <a class="btn ghost" href="#benefits">למה לבחור בזה</a>
+          </div>
+          <small>זהו דף דמו עבור פורטפוליו באפוורק. אין צורך בבקאנד.</small>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="bar">
+            <span class="dot" style="background:#ff5f57"></span>
+            <span class="dot" style="background:#febc2e"></span>
+            <span class="dot" style="background:#28c840"></span>
+          </div>
+<pre><code>&lt;!-- מבנה בסיסי --&gt;
+&lt;section class="hero"&gt;...&lt;/section&gt;
+&lt;section id="benefits"&gt;...&lt;/section&gt;
+&lt;section class="slab"&gt;קריאה לפעולה&lt;/section&gt;
+&lt;section id="contact"&gt;טופס&lt;/section&gt;
+
+/* CSS מובייל תחילה */
+.container { max-width: 1100px; margin-inline:auto; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+
+/* טופס נגיש */
+label { font-weight:600 }
+input, select, textarea { border-radius:.7rem; }
+</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits" class="section">
+      <div class="container">
+        <div class="grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12l5 5L21 4" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Mobile‑first</h3>
+            <p>נראה מצוין בכל מכשיר עם פריסה רספונסיבית וריווח נכון.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 8v8m0 0l-3-3m3 3l3-3M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>זמן אספקה מהיר</h3>
+            <p>לסקופים קטנים — 48–72 שעות. מיילסטונים ועדכונים ברורים.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M7.5 4.5h9a2 2 0 012 2v11a2 2 0 01-2 2h-11a2 2 0 01-2-2v-11a2 2 0 012-2z" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Pixel‑perfect</h3>
+            <p>מה‑Figma ללייב עם הקפדה על מרווחים, טיפוגרפיה ומצבי לחיצה/רחיפה.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 5h18M3 10h18M3 15h12" stroke="#111827" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>העברה מסודרת</h3>
+            <p>מיני‑מדריך וצילומי לפני/אחרי לבדיקות קלות.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slab section">
+      <div class="container">
+        <div class="hero-card">
+          <h2 style="margin-top:0">ממחשבה ללינק תוך ימים</h2>
+          <p class="lead">שלחו בריף קצר ואאשר היקף, לוחות זמנים ומחיר פיקס לדף נחיתה פשוט.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#contact" data-scroll>מתחילים</a>
+            <a class="btn ghost" href="#top">חזרה לראש הדף</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 style="margin-top:0">צור קשר</h2>
+        <p class="lead">ספרו בקצרה על הפרויקט. הטופס מדמה שליחה בצד לקוח בלבד.</p>
+        <form id="contact-form" class="form" aria-describedby="form-notice">
+          <div>
+            <label for="name">שם</label>
+            <input id="name" name="name" required placeholder="ישראלה לקוח">
+          </div>
+          <div>
+            <label for="email">אימייל</label>
+            <input id="email" name="email" type="email" required placeholder="client@example.com">
+          </div>
+          <div>
+            <label for="type">סוג פרויקט</label>
+            <select id="type" name="type">
+              <option>דף נחיתה</option>
+              <option>תיקון באג קטן</option>
+              <option>אחר</option>
+            </select>
+          </div>
+          <div>
+            <label for="budget">תקציב (לא חובה)</label>
+            <select id="budget" name="budget">
+              <option value="">לא החלטתי</option>
+              <option>$100 – $250</option>
+              <option>$250 – $500</option>
+              <option>$500 – $1000</option>
+            </select>
+          </div>
+          <div class="full">
+            <label for="message">הודעה</label>
+            <textarea id="message" name="message" required placeholder="שורה או שתיים על המטרה, תוכן והשראות."></textarea>
+            <p class="helper">מענה בתוך 24 שעות.</p>
+          </div>
+          <div class="full" style="display:flex; gap:.6rem; align-items:center">
+            <input id="agree" name="agree" type="checkbox" value="yes" style="width:auto">
+            <label for="agree" style="font-weight:400">מאשר/ת יצירת קשר לגבי הבקשה.</label>
+          </div>
+          <div class="full">
+            <button class="btn primary" type="submit">שליחה</button>
+            <div id="form-notice" class="notice" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2025 YourName Dev — דף דמו לפורטפוליו.</span>
+      <span style="float:left"><a href="index.html">English</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
